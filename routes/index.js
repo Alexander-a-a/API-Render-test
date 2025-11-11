@@ -17,8 +17,8 @@ router.get('/random-number', async function (req, res, next) {
 
 
     function getRandomInt(min, max) {
-        min = Math.ceil(min); // Ensure min is an integer
-        max = Math.floor(max); // Ensure max is an integer
+        min = Math.ceil(min); 
+        max = Math.floor(max); 
         return Math.floor(Math.random() * (max - min + 1)) + min;
     }
     const randomNum = getRandomInt(1, 10);
